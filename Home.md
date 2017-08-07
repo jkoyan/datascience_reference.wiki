@@ -16,4 +16,4 @@ There's a few python notebooks where I explore in detail about Univariate and Bi
 The code uses visualization tools to explore the topics.
 
 ### Data Visualization
-The data visualization notebooks can be found [here](https://github.com/jkoyan/datascience_reference/tree/master/data-visualization)
+The data visualization notebooks can be found [here](https://github.com/jkoyan/datascience_reference/tree/master/data-visualization). The code uses the Matplotlib framework to generate the plots.
