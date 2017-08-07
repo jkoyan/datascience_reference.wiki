@@ -9,3 +9,7 @@ Following Frameworks are used in the notebooks -
 - Matplotlib : For data visualization.
 - Scipy: Statistics
 - Scikit-learn : Machine Learning
+
+### Statistics 
+#### Univariate and Bivariate statistics
+There's a few python notebooks where I explore in detail about Univariate and Bivariate statistics. [Here's the link to the folder.](https://github.com/jkoyan/datascience_reference/tree/master/statistics)
